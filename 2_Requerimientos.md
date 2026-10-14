@@ -14,10 +14,10 @@
 7. El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre.
 
 ## Requerimientos no Funcionales 
-1.La interfaz debe ser de línea de comandos (consola), clara y amigable.
+1. La interfaz debe ser de línea de comandos (consola), clara y amigable.
 
-2.El código debe estar estructurado siguiendo principios SOLID.
+2. El código debe estar estructurado siguiendo principios SOLID.
 
-3.El sistema debe ser fácilmente extensible para futuras funcionalidades (como monitoreo de progreso).
+3. El sistema debe ser fácilmente extensible para futuras funcionalidades (como monitoreo de progreso).
 
-4.Debe incluir pruebas unitarias para los casos principales.
+4. Debe incluir pruebas unitarias para los casos principales.
