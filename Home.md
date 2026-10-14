@@ -3,8 +3,8 @@ Este proyecto implementa un sistema modulas para gestionar usuarios, entrenadore
 Esta desarrollado en C# usando principios SOLID
 
 **Contenido de esta documentación:** 
-1. [Análisis del problema] ()
-2. [Requerimientos] ()
-3. [Modelado UML] ()
-4. [Diseño de subsistemas] ()
+1. [Análisis del problema](https://github.com/xim-3210/Ap1_Ap2_Ap3_TP_P2/wiki/1_Analisis-del-problema)
+2. [Requerimientos]()
+3. [Modelado UML]()
+4. [Diseño de subsistemas]()
 
